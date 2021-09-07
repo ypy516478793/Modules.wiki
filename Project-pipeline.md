@@ -8,9 +8,14 @@
 
 ## utils
 
+## results
+
+## reports
+
 ## scripts
 
-## .py files
+## files
 
 ### main.py
 ### debug.py
+### note.txt
